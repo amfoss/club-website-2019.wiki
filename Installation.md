@@ -36,3 +36,13 @@ nvm install node
 nvm install --lts
 ```
 
+## Step 4: Start Developing
+
+Fork and Clone the Repo and start installation
+```
+git clone https://github.com/yourusername/website.git
+npm install
+npm start
+```
+Your site is now running at `https://localhost:8000` and GraphQL at `https://localhost:8000/___graphql`
+
